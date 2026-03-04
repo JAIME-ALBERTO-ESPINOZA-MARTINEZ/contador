@@ -24,7 +24,7 @@ wheels = [
 ]
 
 [[package]]
-name = "contador"
+name = "Calculadora"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
